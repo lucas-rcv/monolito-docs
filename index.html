@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monolito theme documentation</title>
+<meta name="description" content="Documentation for Monolito, a Shopify theme for single-product and small-catalog brands: setup, presets, sections, product page, collections, cart and FAQ.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">MONOLITO <span>Docs</span></a>
+  <nav><a href="./">Documentation</a><a href="support.html">Support</a></nav>
+</header>
+
+<div class="layout">
+<aside class="toc" aria-label="Contents">
+  <p class="toc-title">Contents</p>
+  <ol>
+    <li><a href="#start">Getting started</a></li>
+    <li><a href="#presets">Presets</a></li>
+    <li><a href="#settings">Theme settings</a></li>
+    <li><a href="#hero">Hero product</a></li>
+    <li><a href="#anatomy">Anatomy</a></li>
+    <li><a href="#ritual">Ritual steps</a></li>
+    <li><a href="#content">Content sections</a></li>
+    <li><a href="#product">Product page</a></li>
+    <li><a href="#collection">Collections and search</a></li>
+    <li><a href="#cart">Cart</a></li>
+    <li><a href="#header-footer">Header and footer</a></li>
+    <li><a href="#languages">Markets and languages</a></li>
+    <li><a href="#updates">Updating the theme</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ol>
+</aside>
+
+<main>
+<section class="intro">
+  <p class="kicker">Theme documentation</p>
+  <h1>Monolito</h1>
+  <p class="lead">A Shopify theme for brands that sell one product, or a few. The home page works as the product page: a giant wordmark, the buy panel on the first screen, and sections that explain the product.</p>
+</section>
+
+<section id="start">
+  <h2>Getting started</h2>
+  <ol class="steps">
+    <li><strong>Add the theme.</strong> In your Shopify admin go to <em>Online Store → Themes</em>, find Monolito in the Theme Store and click <em>Add theme</em>. Choose the preset (Monolito, Basalto or Caliza) that is closest to your brand. You can change every color later.</li>
+    <li><strong>Pick your hero product.</strong> Click <em>Customize</em>. On the home page, select the <em>Hero product</em> section and choose your product. The giant wordmark uses the product title unless you type a shorter <em>Wordmark text</em>. Three to six characters look best; longer words shrink to fit.</li>
+    <li><strong>Turn on color swatches.</strong> In <em>Products</em>, open your product and edit the option that holds colors. Connect it to the <em>Color</em> category metafield, or add a swatch color to each value. Monolito uses the swatch color as the page accent when a customer selects that variant.</li>
+    <li><strong>Add your content.</strong> Fill in Anatomy, Ritual steps, Comparison table and FAQ on the home page, or remove the ones you do not need. Every section can be hidden, reordered or duplicated.</li>
+    <li><strong>Set up menus.</strong> In <em>Online Store → Navigation</em>, edit the main menu and footer menu, then select them in the Header and Footer sections.</li>
+  </ol>
+</section>
+
+<section id="presets">
+  <h2>Presets</h2>
+  <div class="cards">
+    <div class="card"><span class="swatch" style="background:#DEDBD4"></span><h3>Monolito</h3><p>Concrete grey with an earthy accent. Designed for food, drink and homeware.</p></div>
+    <div class="card"><span class="swatch" style="background:#151515"></span><h3>Basalto</h3><p>Dark background, square corners, brass accent. Designed for design objects and electronics.</p></div>
+    <div class="card"><span class="swatch" style="background:#2F5D4E"></span><h3>Caliza</h3><p>Warm white, rounded corners, deep green. Designed for skincare and beauty.</p></div>
+  </div>
+  <p>Presets only change theme settings, so you can switch styles at any time in <em>Theme settings</em> without losing your content.</p>
+</section>
+
+<section id="settings">
+  <h2>Theme settings</h2>
+  <p>Open <em>Customize → Theme settings</em> (the gear icon).</p>
+  <dl class="defs">
+    <dt>Logo</dt><dd>Logo image, logo width and favicon. Without a logo, the store name is shown.</dd>
+    <dt>Colors</dt><dd>Background, panels and cards, text, secondary text, lines, button, button text, <strong>product accent</strong> and sale price. The product accent is replaced by the selected variant's swatch color when one exists.</dd>
+    <dt>Typography</dt><dd>Heading and body fonts from the Shopify font library, and a heading size multiplier.</dd>
+    <dt>Layout</dt><dd>Page width, side margin, button corner radius and panel corner radius.</dd>
+    <dt>Products</dt><dd>Show vendor and color swatches on product cards, and choose the card image ratio (square or portrait).</dd>
+    <dt>Social media</dt><dd>Links for Instagram, TikTok, Facebook, YouTube and Pinterest, shown in the footer.</dd>
+  </dl>
+</section>
+
+<section id="hero">
+  <h2>Hero product</h2>
+  <p>The first section of the home page. It shows one product with its full buy panel, so customers can buy without leaving the home page.</p>
+  <dl class="defs">
+    <dt>Section settings</dt><dd>Product, show giant wordmark, wordmark text, wordmark superscript (for example "02") and show sticky buy bar. The sticky bar appears at the bottom of the screen once the buy panel scrolls out of view.</dd>
+    <dt>Blocks</dt><dd>Title, vendor, SKU, rating, price, description, variant picker, buy buttons, perks, text, collapsible row, Custom Liquid and app blocks. Drag blocks to reorder them.</dd>
+    <dt>Rating</dt><dd>Reads the <code>reviews.rating</code> metafield that most review apps fill in. Nothing is shown if the product has no rating.</dd>
+    <dt>Buy buttons</dt><dd>Quantity selector, add to cart, dynamic checkout buttons (Shop Pay, Apple Pay and others), pickup availability, subscription options and the gift card recipient form for gift card products.</dd>
+  </dl>
+  <p>The same blocks are available in <em>Product information</em> on product pages.</p>
+</section>
+
+<section id="anatomy">
+  <h2>Anatomy</h2>
+  <p>An image with numbered hotspots linked to a list of specifications. Use it for materials, ingredients, components or measurements.</p>
+  <ol class="steps">
+    <li>Choose an <em>Image</em>, or select a product under <em>Or use product image</em> to use its featured image.</li>
+    <li>Add up to eight <em>Hotspot</em> blocks. Each has a heading, a value (for example "5%" or "1.4 kg") and a description.</li>
+    <li>Place each point with <em>Horizontal position</em> and <em>Vertical position</em> (percent of the image width and height). 0/0 is the top-left corner.</li>
+  </ol>
+  <p class="note">Tip: use an image with the product centered on a plain background so the points stay readable on mobile.</p>
+</section>
+
+<section id="ritual">
+  <h2>Ritual steps</h2>
+  <p>Timed steps for a recipe, a skincare routine or a setup guide. With the timer turned on, customers press the button and each step highlights when its time arrives.</p>
+  <dl class="defs">
+    <dt>Section settings</dt><dd>Subheading, heading, show timer and timer button label.</dd>
+    <dt>Step blocks (up to 6)</dt><dd><em>Starts at (seconds)</em>, amount (a large label such as "150 ml" or "2 drops"), heading and text. The timer ends at the last step.</dd>
+  </dl>
+</section>
+
+<section id="content">
+  <h2>Content sections</h2>
+  <dl class="defs">
+    <dt>Comparison table</dt><dd>Your product against two alternatives. Add one <em>Row</em> block per feature. Your product's column is highlighted.</dd>
+    <dt>Testimonials</dt><dd>Up to six quotes with an author.</dd>
+    <dt>FAQ</dt><dd>Question blocks shown as an accordion. Keep <em>Enable FAQ structured data</em> on so search engines can show your answers. Turn it off if another app already adds FAQ data.</dd>
+    <dt>Image with text</dt><dd>Image or video next to a heading, text and button. Use <em>Image on the right</em> to flip the layout.</dd>
+    <dt>Rich text</dt><dd>Subheading, heading, text and button blocks, aligned left or center.</dd>
+    <dt>Product grid</dt><dd>Products from a collection, with an optional "View all" link.</dd>
+    <dt>Product recommendations</dt><dd>Related or complementary products, chosen by Shopify. Complementary products are set in the Search &amp; Discovery app.</dd>
+    <dt>Newsletter</dt><dd>Email signup. Subscribers appear in <em>Customers</em> with email marketing accepted.</dd>
+    <dt>Custom Liquid</dt><dd>Add your own Liquid or HTML, for example an embed code.</dd>
+  </dl>
+</section>
+
+<section id="product">
+  <h2>Product page</h2>
+  <p>The <em>Product information</em> section uses the same blocks as Hero product. When a customer changes variant, the price, media, availability, SKU, URL and accent color update without reloading the page.</p>
+  <ul>
+    <li><strong>Media:</strong> images, videos, YouTube and Vimeo links, and 3D models. Variant images are shown when their variant is selected.</li>
+    <li><strong>Quantity rules:</strong> minimum, maximum and increment rules from B2B catalogs are respected by the quantity selector.</li>
+    <li><strong>Subscriptions:</strong> products with selling plans show the plan options above the buy button.</li>
+    <li><strong>Collapsible rows:</strong> use them for materials, care, shipping or ingredients.</li>
+  </ul>
+</section>
+
+<section id="collection">
+  <h2>Collections and search</h2>
+  <ul>
+    <li><strong>Filters:</strong> enable <em>Filtering and sorting</em> in the Collection grid section. Choose which filters appear in the Search &amp; Discovery app. Color filters show swatches.</li>
+    <li><strong>Collection grid:</strong> collection image, description, products per page and columns on desktop.</li>
+    <li><strong>Predictive search:</strong> the search icon in the header shows products, collections, pages and articles as the customer types.</li>
+  </ul>
+</section>
+
+<section id="cart">
+  <h2>Cart</h2>
+  <p>The cart page shows variant options, subscription plans, unit prices, applied discounts, an optional order note and accelerated checkout buttons. Quantities update without reloading the page. Turn the note on with <em>Show order notes</em>.</p>
+</section>
+
+<section id="header-footer">
+  <h2>Header and footer</h2>
+  <dl class="defs">
+    <dt>Announcement bar</dt><dd>Up to three announcements, each with an optional link.</dd>
+    <dt>Header</dt><dd>Main menu, customer account menu and <em>Enable sticky header</em>.</dd>
+    <dt>Footer</dt><dd>Heading, footer menu, newsletter signup, Follow on Shop, country/region selector, language selector and payment icons.</dd>
+  </dl>
+</section>
+
+<section id="languages">
+  <h2>Markets and languages</h2>
+  <p>Monolito includes English and Spanish. To sell in other countries, add markets and currencies in <em>Settings → Markets</em> and turn on the country/region selector in the footer. To add a language, publish it in <em>Settings → Languages</em> and translate the theme texts with the Translate &amp; Adapt app.</p>
+</section>
+
+<section id="updates">
+  <h2>Updating the theme</h2>
+  <p>When a new version is released, Shopify shows an update notice in <em>Online Store → Themes</em>. Updating adds a new copy of the theme with your settings and content. Preview it, then publish it. Code edits you made yourself are not carried over, so keep a note of them.</p>
+</section>
+
+<section id="faq">
+  <h2>FAQ</h2>
+  <details><summary>Can I use Monolito with more than one product?</summary><p>Yes. Collections, search, product grids and recommendations work with any catalog size. The design is tuned for brands with one hero product and a few accessories.</p></details>
+  <details><summary>Why is my accent color not changing?</summary><p>The accent follows swatch colors. Connect your color option to the Color category metafield or add a swatch to each value. Without swatches, the Product accent color from Theme settings is used.</p></details>
+  <details><summary>The wordmark is too long.</summary><p>Type a shorter text in <em>Wordmark text</em>, for example a model name. Long words shrink automatically to fit the screen.</p></details>
+  <details><summary>Where do product ratings come from?</summary><p>From the <code>reviews.rating</code> metafield, which review apps such as Judge.me or the Shopify Product Reviews app fill in. Monolito never shows ratings that do not exist.</p></details>
+  <details><summary>Does Monolito support app blocks?</summary><p>Yes. Product sections accept app blocks, and every template supports app sections and the Custom Liquid section.</p></details>
+  <details><summary>I need help.</summary><p>Use the <a href="support.html">support form</a>. We answer within two business days.</p></details>
+</section>
+</main>
+</div>
+
+<footer class="foot"><span>Monolito theme for Shopify</span><a href="support.html">Contact support</a></footer>
+</body>
+</html>
